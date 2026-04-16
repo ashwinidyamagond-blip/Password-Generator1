@@ -28,3 +28,7 @@ password-generator/
 │── style.css
 │── script.js
 │── README.md
+
+🌐 Live Demo
+
+https://ashwinidyamagond-blip.github.io/Password-Generator1/
